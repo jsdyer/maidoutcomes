@@ -1,0 +1,34 @@
+{
+  "captured_utc": "2026-12-24T21:55:45+00:00",
+  "sha256": "fb0a9300523da3c1ac3538ad5c6b9b24ebba03aa3bff00c8badf1d2c9e847698",
+  "sources": {
+    "2019": {
+      "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2019.html",
+      "sha256": "2b25fba82b56831d6ccf2e1ac43d619937c4cabc44bafb4287c662c3a801ba91"
+    },
+    "2020": {
+      "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2020.html",
+      "sha256": "e58b23491086a92bd081d725af1a8848178eb88f40c9305a04aaf13200f51daf"
+    },
+    "2021": {
+      "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2021.html",
+      "sha256": "c460e06cd25f049f7911b508c6ae322521eacf59a803361d783b601bc1daa9d6"
+    },
+    "2022": {
+      "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2022.html",
+      "sha256": "5a05d5f84ab9713c7c0634e27ff9a5c4aa9b3d234a1a9d3245122893fb1157d5"
+    },
+    "2023": {
+      "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2023.html",
+      "sha256": "e3642aea42fa87038df5739a172741aba06ec35676c03a45c0ac9e1b5b13cf1a"
+    },
+    "2024": {
+      "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2024.html",
+      "sha256": "3b0703ef1e0c35c54c489be338098d1048964017d232f9b768bb5357da4359c5"
+    },
+    "2025": {
+      "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/seventh-annual-report-medical-assistance-dying.html",
+      "sha256": "7a64f6351deaafe7bfd6ad4c1f184141397a6081435daacb2734ab1fa63c9aa6"
+    }
+  }
+}

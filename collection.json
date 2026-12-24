@@ -1,0 +1,8 @@
+{
+  "programs": [
+    "refresh.py"
+  ],
+  "scope": "Health Canada’s annual reports distinguish requests, provisions and other recorded outcomes. Suppressed values stay hidden.",
+  "selector": "period",
+  "source": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2024.html"
+}

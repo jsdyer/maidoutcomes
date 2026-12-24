@@ -1,16 +1,26 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "maidoutcomes",
+  "title": "MAID Outcomes",
+  "description": "Explore Canada’s published medical assistance in dying statistics, from resolved requests and outcomes to revisions across annual reports.",
+  "category": "explorers",
+  "tags": [
+    "MAID",
+    "assisted",
+    "dying",
+    "Health",
+    "Canada",
+    "requests",
+    "provisions",
+    "outcomes"
+  ],
+  "icon": "file-text",
+  "url": "/maidoutcomes/",
+  "source": "https://github.com/jsdyer/maidoutcomes",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "Health Canada’s annual reports distinguish requests, provisions and other recorded outcomes. Suppressed values stay hidden.",
+    "cadence": "Weekly source checks"
   }
 }

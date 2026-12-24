@@ -1,40 +1,90 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
+<html lang="en-CA">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
+  <meta name="description" content="Explore Canadian medical assistance in dying reports by year and province. Read the reported outcomes of requests and compare figures across Health Canada editions.">
+  <title>Canadian MAID requests and published outcomes · MAID Outcomes</title>
   <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
-  {{VISIT_COUNTER}}
+  <script defer src="./data.js"></script>
+  <script defer src="./app.js"></script>
 </head>
-<body data-tool-id="{{TOOL_ID}}">
+<body data-tool-id="maidoutcomes">
   <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
+  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="#sources">Sources &amp; data ↓</a></header>
   <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
+    <div class="intro">
+      <span class="kicker">Canada &nbsp; / &nbsp; Health reporting</span>
+      <h1>MAID Outcomes</h1>
+      <p>What happens after someone requests medical assistance in dying (MAID)? See the outcomes Health Canada recorded, and how the published numbers changed in later reports.</p>
+      <p class="commitments">No account · No tracking · Official sources</p>
+    </div>
+    <section aria-labelledby="question">
+      <div class="line">
+        <h2 id="question">How requests were resolved</h2>
+        <a href="#history">Compare report editions ↓</a>
       </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
+      <div class="switches">
+        <label>Annual report<select id="period"></select></label>
+        <label>Canada, province or territory<select id="region"></select></label>
+      </div>
+      <div class="split hero">
+        <div>
+          <div id="result" role="status"></div>
+          <p class="note" id="scope"></p>
+        </div>
+        <div>
+          <div id="breakdown" class="bars"></div>
+          <p class="note" id="scale"></p>
+        </div>
+      </div>
+      <p>The counts cover requests resolved during the year, including ones made earlier. Someone can withdraw a request and later make another. The totals can therefore include the same person more than once.</p>
+      <div class="actions"><button id="share">Copy link to this view</button><span id="copied" role="status"></span></div>
+      <p class="source"><a id="report">Health Canada report</a><span id="checked"></span></p>
+      <noscript>Enable JavaScript for these comparisons or open Health Canada’s reports below.</noscript>
+    </section>
+    <section aria-labelledby="compare-heading">
+      <span class="kicker">Across Canada</span>
+      <h2 id="compare-heading">Compare one outcome at a time</h2>
+      <p>These are counts. Population sizes and reporting practices differ, so a larger number alone tells us little about access to care.</p>
+      <div class="switches"><label>Outcome<select id="outcome"></select></label></div>
+      <div id="regional" class="scroller" tabindex="0" role="region" aria-label="Regional outcome counts in each report"></div>
+      <p class="note">X means Health Canada withheld a number for confidentiality. A dash means the table has no value for this area. Zero is shown only when the source explicitly reports it. The 2025 report omits Nunavut from Table C.1 and records zero provisions in the text of section 2.2.</p>
+    </section>
+    <section id="history" aria-labelledby="revision-heading">
+      <span class="kicker">Publication history</span>
+      <h2 id="revision-heading">Why might the same year have two figures?</h2>
+      <p>Health Canada can revise earlier figures when it receives corrections and additional reports. Choose the year MAID was provided to see what each annual report recorded for Canada.</p>
+      <div class="switches"><label>Year MAID was provided<select id="event"></select></label><button type="button" id="example">See the 2020 discrepancy</button></div>
+      <p id="change" class="callout" role="status"></p>
+      <div id="revisions" class="scroller" tabindex="0" role="region" aria-label="National figures by report edition"></div>
+      <p id="conflict" class="note"></p>
+      <p class="note">Only editions that published a count for the chosen year appear. The first four reports include earlier data supplied by jurisdictions. Reporting was voluntary before November 2018, and the 2016 coverage period varied. The figures show what each edition published. Different definitions and cutoffs can affect comparisons.</p>
+      <details>
+        <summary>Explore the national series in one edition</summary>
+        <p>Each report since 2024 presents a national series by two sets of safeguards. In Track 1, a person’s natural death was reasonably foreseeable. In Track 2, it was not. These counts cover people who received MAID.</p>
+        <label>Edition<select id="edition"></select></label>
+        <div id="tracks" class="scroller" role="region" tabindex="0" aria-label="National counts by safeguard track"></div>
+        <p class="note">Track 2 became available under federal law in 2021. The report includes 18 cases in Quebec under court exemptions in 2020. A dash marks a value the source labels NA. A later provision total cannot be substituted into an earlier report’s breakdown of requests.</p>
+        <a id="series-link">Health Canada · section 2.2</a>
+      </details>
+    </section>
+    <section id="sources" class="sources" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">How to read the reports</h2>
+      <p>A “provision” means a person received MAID. Health Canada counts it in the calendar year of death. The other three outcomes describe a withdrawal, an assessment of ineligibility, or death from another cause. Someone who died of another cause may have been at any of several stages of a request.</p>
+      <p>In 2024 Health Canada changed how it assigned years to requests that ended without MAID. The outcome comparison starts with that report. The longer history uses only published national provision figures. These figures cannot establish individual eligibility or explain anyone’s decision.</p>
+      <details><summary>Policy context as reviewed on December 24, 2026</summary>
+        <p>At that date, the exclusion where a mental illness is the sole underlying medical condition was scheduled to end on March 17, 2027. The government proposed keeping the exclusion through Bill C-41, which also addressed advance requests. The bill was still before Parliament at this review. Consult the current official sources for any subsequent changes.</p>
+        <p><a href="https://justice.canada.ca/eng/csj-sjc/pl/c41/index.html">Justice Canada backgrounder</a> · <a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-41">Current status in Parliament</a></p>
+      </details>
+      <h3>Health Canada annual reports</h3>
+      <div id="sourceList" class="actions"></div>
+      <p class="note">The publication history uses Table 3.1 from 2019–2022, Table 2.1a for 2023 and the national series in section 2.2 for 2024 and 2025. National and regional outcomes use Tables 2.1a and C.1, with the Nunavut note above.</p>
+      <p><a href="https://www.canada.ca/en/health-canada/services/health-services-benefits/medical-assistance-dying/monitoring-reporting.html">Health Canada’s reporting page</a> · <a id="csv">Download aggregate data (CSV)</a> · <a href="https://github.com/jsdyer/maidoutcomes">Saved editions and code</a></p>
+      <p class="note">Adapted from Health Canada. This independent publication has no government endorsement. Your selections stay in this tab unless you share the link.</p>
     </section>
     <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
   </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
+  <footer><span>By Jeffrey Dyer · <a href="https://coolcode.ca/">CoolCode.ca</a></span><a href="https://coolcode.ca/billclock/">Follow federal legislation → Bill Clock</a></footer>
 </body>
 </html>

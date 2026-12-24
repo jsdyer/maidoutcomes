@@ -1,0 +1,173 @@
+report_year,observation_year,source_table,geography,measure,count,status
+2019,2016,Table 3.1,Canada,provided,1015,reported
+2019,2017,Table 3.1,Canada,provided,2833,reported
+2019,2018,Table 3.1,Canada,provided,4467,reported
+2019,2019,Table 3.1,Canada,provided,5631,reported
+2020,2016,Table 3.1,Canada,provided,1018,reported
+2020,2017,Table 3.1,Canada,provided,2838,reported
+2020,2018,Table 3.1,Canada,provided,4478,reported
+2020,2019,Table 3.1,Canada,provided,5660,reported
+2020,2020,Table 3.1,Canada,provided,7595,reported
+2021,2016,Table 3.1,Canada,provided,1018,reported
+2021,2017,Table 3.1,Canada,provided,2838,reported
+2021,2018,Table 3.1,Canada,provided,4480,reported
+2021,2019,Table 3.1,Canada,provided,5661,reported
+2021,2020,Chart 3.1 text,Canada,provided_chart,7603,reported
+2021,2020,Table 3.1,Canada,provided,7630,reported
+2021,2021,Table 3.1,Canada,provided,10064,reported
+2022,2016,Table 3.1,Canada,provided,1018,reported
+2022,2017,Table 3.1,Canada,provided,2838,reported
+2022,2018,Table 3.1,Canada,provided,4493,reported
+2022,2019,Table 3.1,Canada,provided,5665,reported
+2022,2020,Table 3.1,Canada,provided,7611,reported
+2022,2021,Table 3.1,Canada,provided,10092,reported
+2022,2022,Table 3.1,Canada,provided,13241,reported
+2023,2023,2.1a,Canada,provided,15343,reported
+2024,2024,2.1a,Canada,provided,16499,reported
+2024,2024,2.1a,Canada,ineligible,1327,reported
+2024,2024,2.1a,Canada,other_death,4017,reported
+2024,2024,2.1a,Canada,withdrawn,692,reported
+2024,2024,2.1a,Canada,resolved_requests,22535,reported
+2024,2024,C.1,N.L.,provided,108,reported
+2024,2024,C.1,N.L.,withdrawn,0,reported
+2024,2024,C.1,N.L.,ineligible,5,reported
+2024,2024,C.1,N.L.,other_death,35,reported
+2024,2024,C.1,P.E.I.,provided,57,reported
+2024,2024,C.1,P.E.I.,withdrawn,0,reported
+2024,2024,C.1,P.E.I.,ineligible,,suppressed
+2024,2024,C.1,P.E.I.,other_death,17,reported
+2024,2024,C.1,N.S.,provided,445,reported
+2024,2024,C.1,N.S.,withdrawn,,suppressed
+2024,2024,C.1,N.S.,ineligible,5,reported
+2024,2024,C.1,N.S.,other_death,93,reported
+2024,2024,C.1,N.B.,provided,283,reported
+2024,2024,C.1,N.B.,withdrawn,,suppressed
+2024,2024,C.1,N.B.,ineligible,10,reported
+2024,2024,C.1,N.B.,other_death,61,reported
+2024,2024,C.1,Que.,provided,5998,reported
+2024,2024,C.1,Que.,withdrawn,409,reported
+2024,2024,C.1,Que.,ineligible,612,reported
+2024,2024,C.1,Que.,other_death,1164,reported
+2024,2024,C.1,Ont.,provided,4944,reported
+2024,2024,C.1,Ont.,withdrawn,99,reported
+2024,2024,C.1,Ont.,ineligible,178,reported
+2024,2024,C.1,Ont.,other_death,878,reported
+2024,2024,C.1,Man.,provided,186,reported
+2024,2024,C.1,Man.,withdrawn,41,reported
+2024,2024,C.1,Man.,ineligible,175,reported
+2024,2024,C.1,Man.,other_death,146,reported
+2024,2024,C.1,Sask.,provided,341,reported
+2024,2024,C.1,Sask.,withdrawn,48,reported
+2024,2024,C.1,Sask.,ineligible,86,reported
+2024,2024,C.1,Sask.,other_death,166,reported
+2024,2024,C.1,Alta.,provided,1117,reported
+2024,2024,C.1,Alta.,withdrawn,35,reported
+2024,2024,C.1,Alta.,ineligible,86,reported
+2024,2024,C.1,Alta.,other_death,492,reported
+2024,2024,C.1,B.C.,provided,2997,reported
+2024,2024,C.1,B.C.,withdrawn,56,reported
+2024,2024,C.1,B.C.,ineligible,167,reported
+2024,2024,C.1,B.C.,other_death,957,reported
+2024,2024,C.1,Yuk.,provided,14,reported
+2024,2024,C.1,Yuk.,withdrawn,0,reported
+2024,2024,C.1,Yuk.,ineligible,0,reported
+2024,2024,C.1,Yuk.,other_death,,suppressed
+2024,2024,C.1,N.W.T.,provided,,suppressed
+2024,2024,C.1,N.W.T.,withdrawn,,suppressed
+2024,2024,C.1,N.W.T.,ineligible,,suppressed
+2024,2024,C.1,N.W.T.,other_death,,suppressed
+2024,2024,C.1,Nvt.,provided,,suppressed
+2024,2024,C.1,Nvt.,withdrawn,0,reported
+2024,2024,C.1,Nvt.,ineligible,,suppressed
+2024,2024,C.1,Nvt.,other_death,0,reported
+2024,2019,2.2 time series,Canada,track_1,5461,reported
+2024,2019,2.2 time series,Canada,track_2,,NA
+2024,2019,2.2 time series,Canada,provided,5461,reported
+2024,2020,2.2 time series,Canada,track_1,7451,reported
+2024,2020,2.2 time series,Canada,track_2,18,reported
+2024,2020,2.2 time series,Canada,provided,7469,reported
+2024,2021,2.2 time series,Canada,track_1,9842,reported
+2024,2021,2.2 time series,Canada,track_2,224,reported
+2024,2021,2.2 time series,Canada,provided,10066,reported
+2024,2022,2.2 time series,Canada,track_1,12730,reported
+2024,2022,2.2 time series,Canada,track_2,469,reported
+2024,2022,2.2 time series,Canada,provided,13199,reported
+2024,2023,2.2 time series,Canada,track_1,14802,reported
+2024,2023,2.2 time series,Canada,track_2,625,reported
+2024,2023,2.2 time series,Canada,provided,15427,reported
+2024,2024,2.2 time series,Canada,track_1,15767,reported
+2024,2024,2.2 time series,Canada,track_2,732,reported
+2025,2025,2.1a,Canada,provided,17953,reported
+2025,2025,2.1a,Canada,ineligible,1137,reported
+2025,2025,2.1a,Canada,withdrawn,746,reported
+2025,2025,2.1a,Canada,other_death,4090,reported
+2025,2025,2.1a,Canada,resolved_requests,23926,reported
+2025,2025,C.1,N.L.,provided,128,reported
+2025,2025,C.1,N.L.,withdrawn,,suppressed
+2025,2025,C.1,N.L.,ineligible,5,reported
+2025,2025,C.1,N.L.,other_death,30,reported
+2025,2025,C.1,P.E.I.,provided,71,reported
+2025,2025,C.1,P.E.I.,withdrawn,,suppressed
+2025,2025,C.1,P.E.I.,ineligible,22,reported
+2025,2025,C.1,P.E.I.,other_death,24,reported
+2025,2025,C.1,N.S.,provided,507,reported
+2025,2025,C.1,N.S.,withdrawn,,suppressed
+2025,2025,C.1,N.S.,ineligible,,suppressed
+2025,2025,C.1,N.S.,other_death,124,reported
+2025,2025,C.1,N.B.,provided,351,reported
+2025,2025,C.1,N.B.,withdrawn,,suppressed
+2025,2025,C.1,N.B.,ineligible,15,reported
+2025,2025,C.1,N.B.,other_death,68,reported
+2025,2025,C.1,Que.,provided,6567,reported
+2025,2025,C.1,Que.,withdrawn,484,reported
+2025,2025,C.1,Que.,ineligible,500,reported
+2025,2025,C.1,Que.,other_death,1245,reported
+2025,2025,C.1,Ont.,provided,5302,reported
+2025,2025,C.1,Ont.,withdrawn,116,reported
+2025,2025,C.1,Ont.,ineligible,163,reported
+2025,2025,C.1,Ont.,other_death,856,reported
+2025,2025,C.1,Man.,provided,202,reported
+2025,2025,C.1,Man.,withdrawn,19,reported
+2025,2025,C.1,Man.,ineligible,85,reported
+2025,2025,C.1,Man.,other_death,117,reported
+2025,2025,C.1,Sask.,provided,368,reported
+2025,2025,C.1,Sask.,withdrawn,26,reported
+2025,2025,C.1,Sask.,ineligible,74,reported
+2025,2025,C.1,Sask.,other_death,131,reported
+2025,2025,C.1,Alta.,provided,1241,reported
+2025,2025,C.1,Alta.,withdrawn,37,reported
+2025,2025,C.1,Alta.,ineligible,98,reported
+2025,2025,C.1,Alta.,other_death,424,reported
+2025,2025,C.1,B.C.,provided,3184,reported
+2025,2025,C.1,B.C.,withdrawn,53,reported
+2025,2025,C.1,B.C.,ineligible,171,reported
+2025,2025,C.1,B.C.,other_death,1066,reported
+2025,2025,C.1,Yuk.,provided,24,reported
+2025,2025,C.1,Yuk.,withdrawn,,suppressed
+2025,2025,C.1,Yuk.,ineligible,,suppressed
+2025,2025,C.1,Yuk.,other_death,,suppressed
+2025,2025,C.1,N.W.T.,provided,8,reported
+2025,2025,C.1,N.W.T.,withdrawn,0,reported
+2025,2025,C.1,N.W.T.,ineligible,,suppressed
+2025,2025,C.1,N.W.T.,other_death,,suppressed
+2025,2025,2.2 narrative,Nvt.,provided,0,reported
+2025,2019,2.2 time series,Canada,track_1,5461,reported
+2025,2019,2.2 time series,Canada,track_2,,NA
+2025,2019,2.2 time series,Canada,provided,5461,reported
+2025,2020,2.2 time series,Canada,track_1,7451,reported
+2025,2020,2.2 time series,Canada,track_2,18,reported
+2025,2020,2.2 time series,Canada,provided,7469,reported
+2025,2021,2.2 time series,Canada,track_1,9843,reported
+2025,2021,2.2 time series,Canada,track_2,224,reported
+2025,2021,2.2 time series,Canada,provided,10067,reported
+2025,2022,2.2 time series,Canada,track_1,12741,reported
+2025,2022,2.2 time series,Canada,track_2,469,reported
+2025,2022,2.2 time series,Canada,provided,13210,reported
+2025,2023,2.2 time series,Canada,track_1,14815,reported
+2025,2023,2.2 time series,Canada,track_2,629,reported
+2025,2023,2.2 time series,Canada,provided,15444,reported
+2025,2024,2.2 time series,Canada,track_1,15838,reported
+2025,2024,2.2 time series,Canada,track_2,737,reported
+2025,2024,2.2 time series,Canada,provided,16575,reported
+2025,2025,2.2 time series,Canada,track_1,17146,reported
+2025,2025,2.2 time series,Canada,track_2,807,reported

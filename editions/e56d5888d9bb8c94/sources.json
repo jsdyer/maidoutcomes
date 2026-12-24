@@ -1,0 +1,14 @@
+{
+  "captured_utc": "2026-12-24T20:37:48+00:00",
+  "sha256": "e56d5888d9bb8c94e3a6672a1404d4a1825d0b28751d4c5219c4621aa9fa509f",
+  "sources": {
+    "2024": {
+      "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2024.html",
+      "sha256": "791a2840c23e7cf109b025bedd8d460f5c9ecf398d6dff0400d61f4082c8594c"
+    },
+    "2025": {
+      "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/seventh-annual-report-medical-assistance-dying.html",
+      "sha256": "cfa968d73bf63b95dff23116cc8558158fb2fdd2e47cb6b7f8f377c2422be8c5"
+    }
+  }
+}

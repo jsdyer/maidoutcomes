@@ -72,28 +72,41 @@ def is_coolcode(tool):
             and tool["source"].rstrip("/") == f"https://github.com/jsdyer/{slug}")
 
 
-def render_page(page, tool, asset_prefix):
-    page = page.replace("{{ASSET_PREFIX}}", asset_prefix)
-    for token, key in {"TITLE": "title", "DESCRIPTION": "description", "TOOL_ID": "id", "SOURCE_URL": "source"}.items():
-        placeholder = "{{" + token + "}}"
-        if placeholder not in page:
-            raise ValueError(f"Missing template placeholder: {placeholder}")
-        page = page.replace(placeholder, escape(tool[key], quote=True))
-    slug = tool["id"]
-    on_coolcode = is_coolcode(tool)
-    site_markup = {
-        "{{COMMITMENTS}}": ('<p data-coolcode-commitments><small>No CoolCode account · No ads · '
-                            '<a href="/about/#our-commitments">How CoolCode works</a></small></p>'),
-        "{{VISIT_COUNTER}}": '<script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>',
-        "{{ISSUE_LINK}}": f'<a href="https://coolcode.ca/report/?tool={slug}" referrerpolicy="no-referrer">Report an issue</a>',
-    }
-    for placeholder, markup in site_markup.items():
-        if placeholder not in page:
-            raise ValueError(f"Missing template placeholder: {placeholder}")
-        page = page.replace(placeholder, markup if on_coolcode else "")
-    if re.search(r"\{\{[A-Z_]+\}\}", page):
-        raise ValueError("Unresolved template placeholder in web/index.html")
-    return add_search_metadata(page, tool)
+def render_page(page,tool,asset_prefix):
+    slug=tool['id']
+    if '<main' not in page or '<h1' not in page or page.count('</body>')!=1:
+        raise ValueError('Missing task heading or page structure')
+    if 'name="description"' not in page:
+        page=page.replace('</head>', '<meta name="description" content="'+escape(tool['description'],quote=True)+'">\n</head>')
+    page=page.replace('</head>', '<link rel="icon" type="image/svg+xml" href="./mark.svg">\n</head>')
+    text='No CoolCode account · No ads · <a href="/about/#our-commitments">How CoolCode works</a>'
+    page=page.replace('No account · No tracking · Official sources',text)
+    if 'How CoolCode works' not in page:
+        page=page.replace('</h1>','</h1><p data-coolcode-commitments><small>'+text+'</small></p>',1)
+    if 'By Jeffrey Dyer' not in page:raise ValueError('Check author credit')
+    report=escape(json.loads((ROOT/'web/status.json').read_text())['checked_at'][:10])
+    bottom=f'''<div class="cc-record" style="padding:1rem 5%;background:#13273c;color:#f7fbff;font:normal 15px/1.8 system-ui;overflow-wrap:anywhere">
+    <a style="color:#a9f1f1" href="/topics/canadian-news-in-numbers/">Canadian news in numbers</a> ·
+    <a style="color:#a9f1f1" href="data.json" download>Download JSON</a> ·
+    <a style="color:#a9f1f1" href="status.json">Source check {report} UTC</a> ·
+    <a style="color:#a9f1f1" href="{escape(tool['source'])}">Methods &amp; archive</a> ·
+    <a style="color:#a9f1f1" href="/report/?tool={slug}" referrerpolicy="no-referrer">Report an issue</a></div>
+    <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>'''
+    page=page.replace('</body>',bottom+'\n</body>')
+    url='https://coolcode.ca/'+slug+'/'
+    dataset={'@type':'Dataset','@id':url+'#data','name':tool['title']+' — published figures','description':tool['data_info']['detail'],'url':url,
+             'isBasedOn':json.loads((ROOT/'collection.json').read_text())['source'],
+             'distribution':{'@type':'DataDownload','encodingFormat':'application/json','contentUrl':url+'data.json'}}
+    return add_search_metadata(page,tool,category='EducationalApplication',datasets=[dataset])
+
+
+def read_data(web):
+    import hashlib
+    content=(web/'data.js').read_text().split('=',1)[1].strip().removesuffix(';')
+    receipt=json.loads((web/'status.json').read_text())
+    if not json.loads(content) or hashlib.sha256(content.encode()).hexdigest()!=receipt['sha256']:
+        raise ValueError('Public data differs from validated source receipt')
+    return content
 
 
 def build(root=ROOT):
@@ -107,6 +120,7 @@ def build(root=ROOT):
     with tempfile.TemporaryDirectory(prefix="coolcode-tool-") as temporary:
         stage = Path(temporary) / "site"
         shutil.copytree(web, stage)
+        (stage/'data.json').write_text(read_data(stage)+'\n')
         index = stage / "index.html"
         page = index.read_text(encoding="utf-8")
         common = read_common_pages(root)
