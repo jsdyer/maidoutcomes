@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-28T16:58:36+00:00",
-  "started_at": "2026-12-28T16:58:20+00:00",
+  "checked_at": "2026-12-29T00:00:30+00:00",
+  "started_at": "2026-12-29T00:00:11+00:00",
   "source_scope": "Health Canada’s annual reports distinguish requests, provisions and other recorded outcomes. Suppressed values stay hidden.",
   "programs": [
     "refresh.py"
   ],
-  "sha256": "90be20b643dd14e2c9f30e3432059f529651bd82c339133e8dcf19e261d9dd96"
+  "sha256": "0db9711326a6377487083a3e5b6ab6090a85934990ab1cf179fa1f3d9aff139b"
 }
